@@ -9,4 +9,13 @@
 |What is the cost of the machine?|2000rs|Constraint|
 |No of the gems taking at a time for the sorting?|1gem|Function|
 |Should it have automatic storage of each color?|Yes|Function|
+|How Many Hour machines Should Work?|2 Hours continuously|Constraint|
+|What should be the Supply type?|Plug in\Battry|Objective|
+|What is the weight of the machine?|3 Kg|Constraint|
+|what is the time to market?|3 Months|Constraint|
+
+
+
+
+
 |
