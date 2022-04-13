@@ -12,7 +12,7 @@
 |How Many Hour machines Should Work?|2 Hours continuously|Constraint|
 |What should be the Supply type?|Plug in\Battry|Objective|
 |What is the weight of the machine?|3 Kg|Constraint|
-|what is the time to market?|3 Months|Constraint|
+|What is the time to market?|3 Months|Constraint|
 
 
 
