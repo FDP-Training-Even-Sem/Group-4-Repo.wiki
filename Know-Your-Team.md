@@ -7,3 +7,6 @@
 |3|Sushant Jadhav|Electronics and Communication Engineering|<img src = "https://github.com/itsabhinay/Training-/blob/main/Sushant.jpeg" height = "110" width = "80">|
 |4|Savita Hanji|Computer Science Engineering| <img src = "https://github.com/itsabhinay/Training-/blob/main/Hanji.jpeg" height = "110" width = "80">|
 |5|Abhinay Gupta|Electrical And Electronics Engineering|<img src = "https://github.com/itsabhinay/Training-/blob/main/Gate_Pic.jpg" height = "110" width = "80">|
+
+
+# 
