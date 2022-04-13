@@ -9,4 +9,3 @@
 |5|Abhinay Gupta|Electrical And Electronics Engineering|<img src = "https://github.com/itsabhinay/Training-/blob/main/Gate_Pic.jpg" height = "110" width = "80">|
 
 
-# NEED Statement 
